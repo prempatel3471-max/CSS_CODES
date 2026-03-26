@@ -1,0 +1,261 @@
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1100px) {
+  .hero-right {
+    width: 360px;
+  }
+
+  .buffet-info {
+    width: 300px;
+  }
+
+  .wine-right {
+    width: 300px;
+  }
+
+  .drinks-right {
+    width: 420px;
+  }
+}
+
+@media (max-width: 900px) {
+  .chefs {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-inner {
+    flex-direction: column-reverse;
+  }
+
+  .hero-left {
+    min-height: 300px;
+  }
+
+  .hero-right {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .menu-banner img {
+    height: 260px;
+    object-position: center;
+  }
+
+  .buffet {
+    flex-direction: column;
+  }
+
+  .buffet-info {
+    width: 100%;
+    text-align: left;
+    align-items: flex-start;
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .three-col {
+    flex-direction: column;
+  }
+
+  .drinks {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .drinks-left h3 {
+    font-size: 48px;
+  }
+
+  .drinks-left .price {
+    font-size: 28px;
+  }
+
+  .drinks-right img {
+    width: 100%;
+    max-width: 100%;
+    height: 240px;
+    object-fit: cover;
+  }
+
+  .wine {
+    flex-direction: column;
+  }
+
+  .wine-right {
+    width: 100%;
+    text-align: left;
+  }
+
+  .wine-list-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .wine-list-grid div {
+    width: 80%;
+  }
+}
+
+@media (max-width: 700px) {
+  .nav {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .header-inner {
+    gap: 12px;
+  }
+
+  .logo {
+    font-size: 1.1rem;
+  }
+
+  .chefs {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy h1 {
+    font-size: 34px;
+  }
+
+  .hero-copy {
+    padding: 28px;
+    text-align: center;
+  }
+
+  .hero-left .hero-overlay {
+    transform: none;
+  }
+
+  .menu-banner img {
+    height: 180px;
+  }
+
+  .buffet-image img,
+  .drinks {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .drinks-left {
+    margin-bottom: 16px;
+  }
+
+  .drinks-right img {
+    width: 100%;
+    max-width: 100%;
+    height: 200px;
+  }
+
+  .wine-left img {
+    height: 200px;
+  }
+
+  .about-panel {
+    padding: 30px 18px;
+  }
+
+  .wine-list-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .wine-list-grid div {
+    width: 80%;
+  }
+
+  .drinks-grid {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .wine-right h3 {
+    width: 100%;
+    text-align: center;
+  }
+
+  .wine-right .price {
+    width: 100%;
+    text-align: center;
+  }
+
+  .about{
+    width: 100%;
+    margin: 0 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .hero-copy h1 {
+    font-size: 28px;
+  }
+
+  .about-panel h2 {
+    font-size: 22px;
+  }
+
+  .menu-banner-text h2 {
+    font-size: 28px;
+    right: 14px;
+  }
+
+  .drinks-left h3 {
+    font-size: 36px;
+  }
+
+  .drinks-left .price {
+    font-size: 22px;
+  }
+
+  .drinks-grid {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+ .drinks-right img {
+    width: 100%;
+    max-width: 100%;
+    height: 200px;
+    overflow: hidden;
+    margin-right: 22px;
+  }
+
+  .wine-list-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .wine-list-grid div {
+    width: 80%;
+  }
+}
+
+@media (max-width: 400px) {
+  .drinks, .wine, .buffet {
+    padding: 0 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-section {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .menu-image,
+  .menu-text {
+    width: 100%;
+    height: 200px;
+  }
+
+  .menu-text h1 {
+    font-size: 1.5rem;
+  }
+} 

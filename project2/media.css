@@ -1,0 +1,278 @@
+@media (min-width: 600px) {
+
+  .search input {
+    width: 160px;
+    background-color: #ffca28;
+    padding: 8px 24px;
+    border: none;
+    box-shadow: 0px 5px 5px rgba(0, 0, 0, 0.1);
+  }
+
+  .search button{
+    background-color: #00bcd4;
+    padding: 6px 16px;
+    border: none;
+  }
+
+  .hero{
+    height: 85vh;
+  }
+
+  .hero-inner {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .hero-left {
+    text-align: left;
+    flex: 1;
+  }
+
+  .hero-right {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .hero-right img {
+    width: 320px;
+  }
+
+  .about-inner {
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .about-left {
+    flex: 1;
+    text-align: left;
+  }
+
+  .about-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .card {
+    max-width: 320px;
+  }
+
+  .shop-items {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .shop-item {
+    width: 100%;
+    max-width: 240px;
+  }
+
+  .team-row {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .member img {
+    width: 160px;
+    height: 160px;
+    border-radius: 8px;
+  }
+
+  .lead{
+    text-align: left;
+  }
+
+  .hero-actions{
+    justify-content: flex-start;
+  }
+}
+
+/* Larger Screens */
+@media (min-width: 769px) {
+  .hamburger {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    box-shadow: none;
+    width: auto;
+  }
+   .search{
+    display: block;
+    display: flex;
+    align-items: center;
+  }
+
+  .hamburger {
+    display: none;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-direction: row;
+    position: static;
+    background: none;
+    box-shadow: none;
+    width: auto;
+    gap: 25px;
+    padding: 0;
+  }
+
+  .nav-links a {
+    font-size: 16px;
+  }
+
+  .hero-inner {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .cards,
+  .shop-items,
+  .team-row,
+  .post-row {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .stats-inner {
+    flex-direction: row;
+    justify-content: space-around;
+  }
+
+  .footer-inner {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+}
+
+
+
+/* Desktop: spacing and larger fonts, more exact layout */
+@media (min-width: 900px) {
+  .container {
+    width: 88%;
+    max-width: 1300px;
+  }
+
+  .team{
+    display: flex;
+  }
+
+  .about-reverse .about-inner{
+    display: flex;
+    flex-direction: none;
+  }
+
+  .hero-actions{
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .hero-left h1 {
+    font-size: 62px;
+    margin-bottom: 20px;
+    color: white;
+    font-weight: 600;
+  }
+
+  .lead {
+    text-align: left;
+    font-size: 26px;
+    margin-bottom: 30px;
+    width: 100%;
+    color: white;
+  }
+
+  .section-sub{
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .hero-right img {
+    transform: translateY(-18px);
+  }
+
+  .video-card {
+    width: 420px;
+  }
+
+  .video-card img {
+    border-radius: 8px;
+  }
+
+  .stats-inner {
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+  }
+
+  .post-row {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .footer-inner {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .about-left h2{
+    font-size: 46px;
+    width: 100%;
+  }
+
+  .about-left p{
+    font-size: 30px;
+    width: 100%;
+  }
+
+  .search{
+    display: block;
+    display: flex;
+    align-items: center;
+  }
+}
+
+@media (min-width: 1100px) {
+
+   .search{
+    display: block;
+    display: flex;
+    align-items: center;
+  }
+
+  .nav-inner {
+    padding: 18px 0;
+  }
+
+  .hero {
+    padding: 48px 0;
+  }
+
+  .services,
+  .shop {
+    padding: 54px 0;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+
+  .hero-left {
+    max-width: 600px;
+  }
+
+
+}

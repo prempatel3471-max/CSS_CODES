@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>VetCare - Landing</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="media.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="logo"><span><img src="./assets/logo.png" alt=""></span></div>
+
+      <!-- Hamburger (for mobile) -->
+      <input type="checkbox" id="menu-toggle">
+      <label for="menu-toggle" class="hamburger">
+        <i class="fa-solid fa-bars fa-xl" style="color: #ffffff;"></i>
+      </label>
+
+      <!-- Navigation Links -->
+      <nav class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#service">Service</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+       <div class="search">
+        <input type="text" placeholder="Search..." />
+        <button aria-label="search">🔍</button>
+      </div>
+    </div>
+  </header>
+
+  
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <h1>First I wanted to be<br>a veterinarian</h1>
+        <p class="lead">
+          Lorem ipsum available, but the majority have suffered alteration in some form,
+          by injected humour randomised words.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary">Contact Us</button>
+          <button class="btn btn-outline">Our Service</button>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- dog assets should visually overlap and sit to right -->
+        <img src="./assets/dog.png" alt="dog" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT BLOCK (text left, assets right) -->
+  <section class="about section-white" id="about">
+    <div class="container about-inner">
+      <div class="about-left">
+        <h2>As a veterinarian and<br>lover of animals.</h2>
+        <p>
+          Lorem ipsum available, but the majority suffered alteration in some form, by
+          injected humour randomised words.
+        </p>
+        <button class="btn btn-outline">Our Service</button>
+      </div>
+
+      <div class="about-right">
+        <div class="video-card">
+          <img src="./assets/love.png" alt="vet with dog" />
+          <!-- <div class="play">▶</div> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES (yellow band with three cards) -->
+  <section class="services" id="service">
+    <div class="container">
+      <h2 class="section-title">Title Here</h2>
+      <p class="section-sub">Lorem ipsum available, but the majority have suffered alteration in some form.</p>
+
+      <div class="cards">
+        <div class="card">
+          <img src="./assets/vac1.png" alt="" />
+          <h3>Veterinarian</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repellat, quis. Facilis consequatur cumque laborum inventore!</p>
+        </div>
+        <div class="card">
+          <img src="./assets/vac2.png" alt="" />
+          <h3>Vaccination Care</h3>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Provident, corrupti dolorum ut aspernatur nostrum modi.</p>
+        </div>
+        <div class="card">
+          <img src="./assets/vac3.png" alt="" />
+          <h3>Dental Care</h3>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti obcaecati deserunt eius labore cupiditate esse.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REPEAT: Video + Text (assets left) -->
+  <section class="about-reverse section-white">
+    <div class="container about-inner">
+      <div class="about-right video-left">
+        <div class="video-card">
+          <img src="./assets/love1.png" alt="video" />
+          <div class="play">▶</div>
+        </div>
+      </div>
+
+      <div class="about-left">
+        <h2>As a veterinarian and<br>lover of animals</h2>
+        <p>
+          Lorem ipsum available, but the majority suffered alteration in some form, by
+          injected humour randomised words.
+        </p>
+        <button class="btn btn-outline">Our Service</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- SHOP / PRICING SECTION (yellow band) -->
+  <section class="shop">
+    <div class="container">
+      <h2 class="section-title">Title Here</h2>
+      <p class="section-sub">Lorem ipsum available, but the majority have suffered alteration in some form.</p>
+
+      <div class="shop-items">
+        <div class="shop-item">
+          <img src="./assets/d1.png" alt="">
+          <div class="price">
+            <span class="old">$50</span> <span class="new">$30</span>
+          </div>
+          <button class="btn btn-primary small">Buy Now</button>
+        </div>
+        <div class="shop-item">
+          <img src="./assets/d2.png" alt="">
+          <div class="price">
+            <span class="old">$40</span> <span class="new">$25</span>
+          </div>
+          <button class="btn btn-primary small">Buy Now</button>
+        </div>
+        <div class="shop-item">
+          <img src="./assets/d3.png" alt="">
+          <div class="price">
+            <span class="old">$45</span> <span class="new">$20</span>
+          </div>
+          <button class="btn btn-primary small">Buy Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="team section-white ters" id="contact">
+    <div class="container">
+      <h2 class="section-title dark">The vetcare team</h2>
+      <p class="section-sub dark">Lorem ipsum available, but the majority have suffered alteration in some form.</p>
+
+      <div class="team-row">
+        <div class="member">
+          <img src="./assets/doc-1.png" alt="">
+          <h4>Jennifer Mullen</h4>
+          <p class="muted">VETERINARY</p>
+        </div>
+        <div class="member">
+          <img src="./assets/doc-2.png" alt="">
+          <h4>Shereen Collins</h4>
+          <p class="muted">ADMINISTRATION</p>
+        </div>
+        <div class="member">
+          <img src="./assets/doc-3.png" alt="">
+          <h4>Jennifer Mullen</h4>
+          <p class="muted">VETERINARY</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS YELLOW BAR -->
+  <section class="stats">
+    <div class="container stats-inner">
+      <div class="stat">
+        <div class="stat-icon"><img src="./assets/heart.png" alt=""></div>
+        <div class="stat-num">+34,793</div>
+        <div class="stat-label">Happy Clients</div>
+      </div>
+      <div class="stat">
+        <div class="stat-icon"><img src="./assets/statiscope.png" alt=""></div>
+        <div class="stat-num">+45,382</div>
+        <div class="stat-label">Department</div>
+      </div>
+      <div class="stat">
+        <div class="stat-icon"><img src="./assets/inj.png" alt=""></div>
+        <div class="stat-num">+54,762</div>
+        <div class="stat-label">Vaccinations</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECENT POSTS -->
+  <section class="posts section-white ters">
+    <div class="container">
+     
+      <h2 class="section-title dark">Recent Posts</h2>
+      <p class="section-sub dark">Lorem ipsum available, but the majority have suffered alteration in some form.</p>
+
+      <div class="post-row">
+        <article class="post-card">
+          <img src="./assets//dc-1.png" alt="">
+          <h4>As a veterinarian and lover of animals</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expedita voluptatem repellendus quam quae magni laudantium culpa provident voluptatum?</p>
+          <p class="muted small">By Admin • Jan 12, 2025</p>
+          <a class="read-more" href="#">Read More →</a>
+        </article>
+
+        <article class="post-card">
+          <img src="./assets/dc-2.png" alt="">
+          <h4>As a veterinarian and lover of animals</h4>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur veniam consequatur optio maxime inventore saepe repudiandae provident fugit.</p>
+          <p class="muted small">By Admin • Jan 12, 2025</p>
+          <a class="read-more" href="#">Read More →</a>
+        </article>
+
+        <article class="post-card">
+          <img src="./assets/dc-3.png" alt="">
+          <h4>As a veterinarian and lover of animals</h4>
+          <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus ducimus nam porro nulla repudiandae ratione doloremque, voluptas assumenda possimus
+          </p>
+          <p class="muted small">By Admin • Jan 12, 2025</p>
+          <a class="read-more" href="#">Read More →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>About</h4>
+        <p class="muted small">History<br>Our Team<br>Brand Guidelines<br>Terms & Conditions<br>Privacy Policy</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <p class="muted small">How to order <br>Order Status<br>Our Product<br>Promo <br>Payment Method</p>
+      </div>
+      <div class="footer-col">
+        <h4>Title Here</h4>
+        <p class="muted small">Lorem ipsum available, but the majority have suffered alteration.</p>
+        <div class="icons">
+         <span> <i class="fa-brands fa-instagram fa-xl" style="color: #000000;"></i></span>
+          <span><i class="fa-brands fa-facebook-f fa-xl" style="color: #000000;"></i></span>
+          <span><i class="fa-brands fa-twitter fa-xl" style="color: #000000;"></i></span>
+         <span><i class="fa-brands fa-whatsapp fa-xl" style="color: #000000;"></i></span> 
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
